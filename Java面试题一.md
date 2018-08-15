@@ -141,6 +141,64 @@
           * 消息的堆积解决思路
           * 自己如何实现消息队列
           * 如何保证消息的有序性
+### 开源框架和容器
+#### 3.1 SSM/Servlet
+          * Servlet的生命周期
+          * 转发与重定向的区别
+          * BeanFactory 和 ApplicationContext 有什么区别
+          * Spring Bean 的生命周期
+          * Spring IOC 如何实现
+          * Spring中Bean的作用域，默认的是哪一个
+          * 说说 Spring AOP、Spring AOP 实现原理
+          * 动态代理（CGLib 与 JDK）、优缺点、性能对比、如何选择
+          * Spring 事务实现方式、事务的传播机制、默认的事务类别
+          * Spring 事务底层原理
+          * Spring事务失效（事务嵌套），JDK动态代理给Spring事务埋下的坑
+          * 如何自定义注解实现功能
+          * Spring MVC 运行流程
+          * Spring MVC 启动流程
+          * Spring 的单例实现原理
+          * Spring 框架中用到了哪些设计模式
+          * Spring 其他产品（Srping Boot、Spring Cloud、Spring Secuirity、Spring Data、Spring AMQP 等）
+          * 有没有用到Spring Boot，Spring Boot的认识、原理
+          * MyBatis的原理
+#### 3.2 Netty
+          * 为什么选择 Netty
+          * 说说业务中，Netty 的使用场景
+          * 原生的 NIO 在 JDK 1.7 版本存在 epoll bug
+          * 什么是TCP 粘包/拆包
+          * TCP粘包/拆包的解决办法
+          * Netty 线程模型
+          * 说说 Netty 的零拷贝
+          * Netty 内部执行流程
+          * Netty 重连实现
+#### 3.3 Tomcat[可参考：《四张图带你了解Tomcat系统架构！》](https://mp.weixin.qq.com/s?__biz=MzI1NDQ3MjQxNA==&mid=2247484905&idx=1&sn=6c8acd89476fadbc4cb9ccfda9c9c2e4&chksm=e9c5fc58deb2754e7519511bb0ed8dcbfa3fe29179663b53f3626643f8b9c82068d9b0464ee6&scene=21#wechat_redirect)
+          * Tomcat的基础架构（Server、Service、Connector、Container）
+          * Tomcat如何加载Servlet的
+          * Pipeline-Valve机制
+### 分布式
+#### 4.1 Nginx
+          * 请解释什么是C10K问题或者知道什么是C10K问题吗？
+          * Nginx简介，可参考《Nginx简介》
+          * 正向代理和反向代理
+          * Nginx几种常见的负载均衡策略
+          * Nginx服务器上的Master和Worker进程分别是什么
+          * 使用“反向代理服务器”的优点是什么?
+#### 4.2 分布式其他[可参考《数据库分库分表策略的具体实现方案》](https://mp.weixin.qq.com/s?__biz=MzI1NDQ3MjQxNA==&mid=2247483931&idx=1&sn=6eda41aa81c1243422a603205d2fad22&chksm=e9c5fbaadeb272bc92537803c14a6f55e1170b1a3b8f60160f66417800c0ace960dfe192717a&scene=21#wechat_redirect)
+          * 谈谈业务中使用分布式的场景
+          * Session 分布式方案
+          * Session 分布式处理
+          * 分布式锁的应用场景、分布式锁的产生原因、基本概念
+          * 分布是锁的常见解决方案
+          * 分布式事务的常见解决方案
+          * 集群与负载均衡的算法与实现
+          * 说说分库与分表设计
+          * 分库与分表带来的分布式困境与应对之策
+#### 4.3 Dubbo[可参考《基于HTTP的RPC实现》](https://mp.weixin.qq.com/s?__biz=MzI1NDQ3MjQxNA==&mid=2247483900&idx=1&sn=c5ca198a66a701f81c2ab118fe7a734a&chksm=e9c5f84ddeb2715bc574e467cd6537ef81f223453e0989ffd136976b48dcc2d961a75be596de&scene=21#wechat_redirect)
+          * 什么是Dubbo
+          * 什么是RPC、如何实现RPC、RPC 的实现原理
+          * Dubbo中的SPI是什么概念
+          * Dubbo的基本原理、执行流程
 
 
 
